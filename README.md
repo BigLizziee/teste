@@ -1,0 +1,60 @@
+- 1 **Teste de Unidade**: A partir da página de documentação da API swagger, verifique todas as rotas estão funcionando corretamente, através do checklist, classifique cada teste como (Funcional, Segurança ou Recuperação de Falhas) conforme exemplo dos primeiros testes nos endpoints de usuários:
+    - **Usuários**:
+    - [x] Rota de Login de usuário
+        - [x] Credenciais corretas retornaram um token JWT (Segurança)
+        - [x] Credenciais incorretas retornaram erro 400 (Recuperação de falhas)
+    - [x] Rota de criação de usuário
+        - [x] Usuário criado com sucesso (Código 201) (Funcional)
+        - [x] Usuário com e-mail já existente retornou erro 400 (Recuperação de falhas)
+        - [x] A rota está protegida por autenticação JWT (Segurança)
+        - [x] A rota deveria estar protegida por autenticação JWT (Funcional, Segurança)
+    - [x] Rota de listagem de usuários
+        - [x] Listagem de usuários retornou sucesso (Funcional)
+        - [x] A rota está protegida por autenticação JWT (Segurança)
+        - [x] Listagem de usuários vazia retornou sucesso (Funcional)
+    - [x] Rota de atualização de usuário
+        - [x] Usuário atualizado com sucesso (Código 202)
+        - [x] Usuário não encontrado retornou erro 404
+        - [x] A rota está protegida por autenticação JWT
+    - [x] Rota de exclusão de usuário
+        - [x] Usuário excluído com sucesso (Código 204)
+        - [x] Usuário não encontrado retornou erro 404
+        - [x] A rota está protegida por autenticação JWT
+    - **Produtos**:
+    - [x] Rota de criação de produto
+        - [x] Produto criado com sucesso (Código 201)
+        - [x] A rota está protegida por autenticação JWT
+    - [x] Rota de listagem de produtos
+        - [x] Listagem de produtos retornou sucesso
+        - [x] A rota está protegida por autenticação JWT
+        - [x] Listagem de produtos vazia retornou sucesso
+    - [x] Rota de atualização de produto
+        - [x] Produto atualizado com sucesso (Código 202)
+        - [x] Produto não encontrado retornou erro 404
+        - [x] A rota está protegida por autenticação JWT
+    - [x] Rota de exclusão de produto
+        - [x] Produto excluído com sucesso (Código 204)
+        - [x] Produto não encontrado retornou erro 404
+        - [x] A rota está protegida por autenticação JWT
+    - **Pedidos**:
+    - [ ] Rota de criação de pedido
+        - [ ] Pedido criado com sucesso (Código 201)
+        - [ ] Pedido com produto não existente retornou erro 400
+        - [ ] Pedido com usuário não existente retornou erro 400
+        - [ ] A rota está protegida por autenticação JWT
+    - [ ] Rota de listagem de pedidos
+        - [ ] Listagem de pedidos retornou sucesso
+        - [ ] A rota está protegida por autenticação JWT
+    - [ ] Rota de atualização de pedido
+        - [ ] Pedido atualizado com sucesso (Código 202)
+        - [ ] Pedido alterado para produto não existente retornou erro 400
+        - [ ] Pedido alterado para usuário não existente retornou erro 400
+        - [ ] A rota está protegida por autenticação JWT
+    - [ ] Rota de exclusão de pedido
+        - [ ] Pedido excluído com sucesso (Código 204)
+        - [ ] Pedido não encontrado retornou erro 404
+        - [ ] A rota está protegida por autenticação JWT
+    - **Exclusão de Usuarios e Produtos**:
+        - [ ] Exclusão de usuário com pedidos cadastrados retorna erro 400
+        - [ ] Exclusão de produto com pedidos cadastrados retorna erro 400
+---
